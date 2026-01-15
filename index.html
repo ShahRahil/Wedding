@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Wedding Celebration</title>
+
+<style>
+:root {
+  --pink: #ff5f9e;
+  --gold: #f6c453;
+  --green: #6bcf9b;
+  --orange: #ff9f43;
+  --purple: #9b59b6;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: #fff;
+  overflow-x: hidden;
+}
+
+/* ---------- HERO ---------- */
+.hero {
+  height: 100vh;
+  background: linear-gradient(135deg, #ffe6f0, #fff);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.couple {
+  display: flex;
+  gap: 50px;
+  margin-bottom: 30px;
+}
+
+.person {
+  width: 120px;
+  height: 220px;
+  position: relative;
+  animation: float 3s ease-in-out infinite;
+}
+
+.head {
+  width: 80px;
+  height: 80px;
+  background: #f1c27d;
+  border-radius: 50%;
+  margin: auto;
+}
+
+.body {
+  width: 100px;
+  height: 120px;
+  background: var(--pink);
+  margin: auto;
+  border-radius: 20px;
+}
+
+.boy .body { background: #6fa8dc; }
+.girl .body { background: #ff8fab; }
+
+@keyframes float {
+  0%,100% { transform: translateY(0); }
+  50% { transform: translateY(-12px); }
+}
+
+/* ---------- SCRATCH CARD ---------- */
+.scratch-container {
+  position: relative;
+  width: 300px;
+  height: 100px;
+  margin-top: 20px;
+}
+
+#date {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  font-weight: bold;
+  color: var(--pink);
+  background: #fff;
+  border-radius: 10px;
+}
+
+canvas {
+  position: absolute;
+  inset: 0;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+/* ---------- SECTIONS ---------- */
+section {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  transition: background 1s;
+}
+
+section h1 {
+  font-size: 3rem;
+  margin-bottom: 30px;
+}
+
+/* ---------- EVENT THEMES ---------- */
+.sangeet { background: linear-gradient(135deg, #6a11cb, #2575fc); color: white; }
+.haldi { background: linear-gradient(135deg, #f7971e, #ffd200); }
+.mehendi { background: linear-gradient(135deg, #11998e, #38ef7d); color: white; }
+.wedding { background: linear-gradient(135deg, #ff416c, #ff4b2b); color: white; }
+.reception { background: linear-gradient(135deg, #1f1c2c, #928dab); color: white; }
+
+/* ---------- EVENT COUPLE ---------- */
+.event-couple {
+  display: flex;
+  gap: 40px;
+  margin-top: 20px;
+}
+
+.event-couple .body {
+  animation: dance 2s infinite alternate;
+}
+
+@keyframes dance {
+  0% { transform: rotate(-2deg); }
+  100% { transform: rotate(2deg); }
+}
+
+/* ---------- SCROLL ANIMATION ---------- */
+.fade {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: 1s;
+}
+
+.fade.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<div
